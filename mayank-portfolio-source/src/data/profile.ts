@@ -57,9 +57,10 @@ export const profileData: ProfileData = {
   location: "Maharashtra, India",
   email: "mayankborase9@gmail.com",
   socials: {
-    github: "https://github.com",
-    linkedin: "https://linkedin.com",
+    github: "https://github.com/mayankborase",
+    linkedin: "https://www.linkedin.com/in/mayank-borase-474a842a3",
     email: "mailto:mayankborase9@gmail.com",
+    instagram: "https://instagram.com/borase_mayank05",
   },
   about: {
     paragraphs: [
